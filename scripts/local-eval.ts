@@ -31,7 +31,7 @@ async function main() {
   const useMd = process.argv.includes("--md");
   const csvPath = findQuestionsCsv(SAMPLES);
   if (!csvPath) {
-    console.error(`評価データが見つかりません (質問 CSV が 1 つ必要): ${SAMPLES} (README の「教材データ」を参照)`);
+    console.error(`評価データが見つかりません (質問 CSV が 1 つ必要): ${SAMPLES} (README の「公開データと教材データ」を参照。教材がない場合は --samples .local/demo-samples)`);
     process.exit(1);
   }
 

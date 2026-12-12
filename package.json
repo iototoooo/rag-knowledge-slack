@@ -7,7 +7,7 @@
     "build": "next build",
     "start": "next start -p 3700",
     "lint": "eslint",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "next typegen && tsc --noEmit",
     "test": "vitest run",
     "eval:local": "tsx scripts/local-eval.ts",
     "check": "npm run typecheck && npm run lint && npm test && npm run build && npm run secrets:check",
